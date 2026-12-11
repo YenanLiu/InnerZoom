@@ -1,6 +1,6 @@
 # Innerzoom 
 
-This repository provides the PyTorch implementation for the **EMNLP 2026** paper "One Forward Beats Two: InnerZoom for Accurate and Efficient GUI Grounding". [[Arxiv]]([https://arxiv.org/abs/2503.12840](https://arxiv.org/pdf/2606.30084))
+This repository provides the PyTorch implementation for the **EMNLP 2026** paper "One Forward Beats Two: InnerZoom for Accurate and Efficient GUI Grounding". [[Arxiv]](https://arxiv.org/abs/2503.12840(https://arxiv.org/pdf/2606.30084))
 
 Training and evaluation code for the paper. In one forward pass the model reads text-to-vision attention to take an ROI, injects those visual tokens into selected decoder layers, and trains with a causal language-model loss.
 
