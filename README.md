@@ -1,4 +1,4 @@
-# Innerzoom (public)
+# Innerzoom 
 
 Training and evaluation code for the paper. In one forward pass the model reads text-to-vision attention to take an ROI, injects those visual tokens into selected decoder layers, and trains with a causal language-model loss.
 
