@@ -5,7 +5,7 @@ This repository provides the PyTorch implementation for the **EMNLP 2026** paper
 Training and evaluation code for the paper. In one forward pass the model reads text-to-vision attention to take an ROI, injects those visual tokens into selected decoder layers, and trains with a causal language-model loss.
 
 ### Approach
-![Pipeline](https://github.com/YenanLiu/DDESeg/blob/main/ddeseg.png)
+![Pipeline](https://github.com/YenanLiu/InnerZoom/blob/main/Snipaste_2026-12-11_11-22-18.png)
 
 ## Training
 
@@ -36,7 +36,7 @@ Paper evaluation scripts:
 
 Default datasets: UI-Vision, ScreenSpot-Pro, ScreenSpot-v2, OSWorld-G, OSWorld-G-Refine.
 
-### 5. Citation
+### Citation
 
 ```
 @article{liu2026one,
