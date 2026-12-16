@@ -107,7 +107,7 @@ DEEPSPEED_CONFIG="${DEEPSPEED_CONFIG:-zero2}"
     check_and_install_deepspeed || true
 }
 
-WANDB_API_KEY="${WANDB_API_KEY:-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}"
+WANDB_API_KEY="${WANDB_API_KEY:-}"
 WANDB_PROJECT="${WANDB_PROJECT:-qwen3vl-zoomin-phase2}"
 WANDB_RUN_NAME="${WANDB_RUN_NAME:-phase2-joint-$(date +%Y%m%d-%H%M)}"
 WANDB_ENTITY="${WANDB_ENTITY:-}"
